@@ -1,13 +1,13 @@
-# Ocelot.ConfigEditor
+# Wireguard
 A configuration editor for Ocelot (https://github.com/TomPallister/Ocelot).
 
-[![Build Status](https://dev.azure.com/pelism/Ocelot.ConfigEditor/_apis/build/status/Ocelot.ConfigEditor-ASP.NET%20Core-CI?branchName=master)](https://dev.azure.com/pelism/Ocelot.ConfigEditor/_build/latest?definitionId=12?branchName=master)
+[![Build Status](https://dev.azure.com/pelism/Wireguard/_apis/build/status/Wireguard-ASP.NET%20Core-CI?branchName=master)](https://dev.azure.com/pelism/Wireguard/_build/latest?definitionId=12?branchName=master)
 
 
 ## How To
 
-1. Add the Ocelot.ConfigEditor nuget package to an Ocelot application
-1. Add the Ocelot.ConfigEditor service with: AddOcelotConfigEditor
+1. Add the Wireguard nuget package to an Ocelot application
+1. Add the Wireguard service with: AddOcelotConfigEditor
 
 Examples:
 
@@ -26,7 +26,7 @@ public void ConfigureServices(IServiceCollection services)
 }
 ```
 
-3. Add the Ocelot.ConfigEditor middleware with: UseOcelotConfigEditor
+3. Add the Wireguard middleware with: UseOcelotConfigEditor
 
 Examples:
 
