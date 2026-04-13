@@ -1,4 +1,4 @@
-# url_shortener
+# WorkTimeCalculator
 A configuration editor for Ocelot (https://github.com/TomPallister/Ocelot).
 
 [![Build Status](https://dev.azure.com/pelism/Wireguard/_apis/build/status/Wireguard-ASP.NET%20Core-CI?branchName=master)](https://dev.azure.com/pelism/Wireguard/_build/latest?definitionId=12?branchName=master)
